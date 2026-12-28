@@ -93,8 +93,7 @@ Click a card to open its repository.
 
 <p>
   <a href="https://github.com/StefannyArias17/GRUdle-Deep-Learning-Game"><picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/projects/grudle-mobile-light.svg" />
-    <source media="(max-width: 600px)" srcset="./assets/projects/grudle-mobile.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/projects/grudle-phone.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/projects/grudle-light.svg" />
     <img src="./assets/projects/grudle.svg" width="100%" alt="GRUdle: Human vs. Artificial Intelligence. A game where a person competes in real time against a neural network to guess a hidden word. My role: designed and developed it from scratch for an internal university talk. Two deep learning models: a GRU network that predicts from the letter sequence, and an MLP that uses the clues gathered so far. Custom Spanish dataset with around 480 words in six categories. End-to-end development: data, training, game logic, AI agent and graphical interface. Technologies: Python, TensorFlow, Keras, NumPy, Tkinter, Google Colab." />
   </picture></a>
@@ -102,8 +101,7 @@ Click a card to open its repository.
 
 <p>
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/projects/nutramed-mobile-light.svg" />
-    <source media="(max-width: 600px)" srcset="./assets/projects/nutramed-mobile.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/projects/nutramed-phone.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/projects/nutramed-light.svg" />
     <img src="./assets/projects/nutramed.svg" width="100%" alt="NutraMed: Functional Medicine Platform. A platform to find functional medicine professionals and book appointments, with a backend of five event-driven microservices. Team project. My role: software designer, tester and owner of all project documentation across every stage of the software engineering process. Technologies: NestJS, PostgreSQL, Prisma, Docker, AWS SNS/SQS, Keycloak." />
   </picture>
@@ -111,8 +109,7 @@ Click a card to open its repository.
 
 <p>
   <a href="https://github.com/StefannyArias17/SC-Metodo-Montecarlo-Propagacion-de-enfermedades"><picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/projects/episim-mobile-light.svg" />
-    <source media="(max-width: 600px)" srcset="./assets/projects/episim-mobile.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/projects/episim-phone.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/projects/episim-light.svg" />
     <img src="./assets/projects/episim.svg" width="100%" alt="EpiSim: Monte Carlo Epidemic Simulation. A stochastic simulation of the SEIR model that studies how a disease spreads and measures the effect of vaccination. Team project. My role: developed most of the implementation. 1,000 independent simulations per scenario, with a population of 10,000 people. Vaccination reduced peak infections by 46.7% within the model. Sensitivity and convergence analysis, confidence intervals, and six statistical tests of the random number generator. Technologies: Python, NumPy, Matplotlib." />
   </picture></a>
@@ -120,8 +117,7 @@ Click a card to open its repository.
 
 <p>
   <a href="https://github.com/maria-sogamoso/simubomber-caos-simulation"><picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/projects/simubomber-caos-mobile-light.svg" />
-    <source media="(max-width: 600px)" srcset="./assets/projects/simubomber-caos-mobile.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/projects/simubomber-caos-phone.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/projects/simubomber-caos-light.svg" />
     <img src="./assets/projects/simubomber-caos.svg" width="100%" alt="SimuBomber: Caos: Simulation-Driven Video Game. A Bomberman-style game with three levels, designed from scratch as a team. My role: contributed to the game design, the search for characters and visual assets, and the implementation of the simulation models. Five models working inside the game: random walks, M/M/1 queues, Monte Carlo, agents and system dynamics. Enemies that perceive, chase and flee, with behavior that adapts to the level of chaos. Technologies: Python, Pygame, NumPy, Matplotlib." />
   </picture></a>
@@ -129,8 +125,7 @@ Click a card to open its repository.
 
 <p>
   <a href="https://github.com/lunna21/Sustentacion-dbscan-umap-t-SNE-MERCHAN_OCHOA_PULIDO_SOSA"><picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/projects/dbscan-t-sne-umap-mobile-light.svg" />
-    <source media="(max-width: 600px)" srcset="./assets/projects/dbscan-t-sne-umap-mobile.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/projects/dbscan-t-sne-umap-phone.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/projects/dbscan-t-sne-umap-light.svg" />
     <img src="./assets/projects/dbscan-t-sne-umap.svg" width="100%" alt="DBSCAN + t-SNE + UMAP: Clustering and Dimensionality Reduction. A comparison of t-SNE and UMAP as a step before DBSCAN clustering. Covers data exploration and preparation, hyperparameter tuning, and evaluation with 13 metrics. Team project. Technologies: Python, scikit-learn, UMAP, Pandas, SciPy, Seaborn, Jupyter." />
   </picture></a>
@@ -138,8 +133,7 @@ Click a card to open its repository.
 
 <p>
   <a href="https://github.com/FernandoCifuentesB/game-star-runner"><picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/projects/star-runner-lite-mobile-light.svg" />
-    <source media="(max-width: 600px)" srcset="./assets/projects/star-runner-lite-mobile.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/projects/star-runner-lite-phone.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/projects/star-runner-lite-light.svg" />
     <img src="./assets/projects/star-runner-lite.svg" width="100%" alt="Star Runner Lite: Web Video Game. A 2D platform game with a REST API that stores scores, applying design patterns and SOLID principles. Team project. My role: developed the menu, character selection and high score screens. Technologies: JavaScript, Kaboom.js, Node.js, Express." />
   </picture></a>
