@@ -1,175 +1,177 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Hola, soy Stefanny Arias. Ingeniería de Sistemas, análisis y ciencia de datos, diseño de software y pruebas" />
+  <img src="./assets/header.svg" width="100%" alt="Hi, I'm Stefanny Arias. Systems and Computing Engineering, data analysis and data science, software design and QA" />
 </p>
 
 <p align="center">
-  <a href="mailto:stefannyariasp05@gmail.com"><img src="https://img.shields.io/badge/Correo-stefannyariasp05-1450A3?style=flat-square&logo=gmail&logoColor=white" alt="Correo" /></a>
-  <a href="https://github.com/StefannyArias17"><img src="https://img.shields.io/badge/GitHub-StefannyArias17-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <!-- Cuando tengas LinkedIn, cambia TU-USUARIO y saca esta línea del comentario:
-  <a href="https://www.linkedin.com/in/TU-USUARIO/"><img src="https://img.shields.io/badge/LinkedIn-Stefanny_Arias-0A66C2?style=flat-square" alt="LinkedIn" /></a>
-  -->
+  <a href="mailto:stefannyariasp05@gmail.com"><img src="./assets/badges/email-me.svg" height="28" alt="Email me" /></a>
+  <a href="https://github.com/StefannyArias17?tab=repositories"><img src="./assets/badges/github-profile.svg" height="28" alt="GitHub profile" /></a>
 </p>
 
----
+## About Me
 
-## Sobre mí
+```python
+class StefannyArias:
+    degree      = "Systems and Computing Engineering @ UPTC"
+    status      = "Final stage, about to graduate"
+    location    = "Colombia 🇨🇴"
 
-<img align="right" src="https://avatars.githubusercontent.com/u/167025551?v=4" width="210" alt="Avatar de Stefanny Arias" />
+    focus       = ["Data Analysis", "Data Science", "Machine Learning"]
+    strengths   = ["Software Design", "QA & Test Automation", "Technical Documentation"]
 
-```javascript
-const stefanny = {
-  rol            : "Ingeniería de Sistemas @ UPTC",
-  etapa          : "Próxima a graduarme",
-  ubicacion      : "Colombia 🇨🇴",
-  especialidades : [
-                     "Análisis y ciencia de datos",
-                     "Machine learning y simulación",
-                     "Diseño de software",
-                     "QA y automatización de pruebas"
-                   ],
-  testing        : ["Selenium", "Cypress",
-                    "Playwright", "Appium"],
-  aprendiendo    : "IBM Data Analyst",
-  contacto       : "stefannyariasp05@gmail.com"
-};
+    data_stack  = ["Python", "Pandas", "NumPy", "scikit-learn", "TensorFlow"]
+    methods     = ["Neural Networks", "Clustering",
+                   "Monte Carlo Simulation", "Agent-Based Modeling"]
+    testing     = ["Selenium", "Cypress", "Playwright", "Appium"]
+
+    learning    = "IBM Data Analyst Professional Certificate"
+    open_to     = ["Data Analyst", "Junior Data Scientist", "QA Engineer"]
+    contact     = "stefannyariasp05@gmail.com"
 ```
 
-Soy estudiante de Ingeniería de Sistemas y Computación, próxima a graduarme y enfocada en **análisis y ciencia de datos**. He llevado proyectos desde la idea hasta un producto que funciona: un juego con redes neuronales creado para una ponencia universitaria, una simulación epidemiológica de 1.000 corridas y un videojuego con cinco modelos de simulación.
+I am a Systems and Computing Engineering student about to graduate, focused on **data analysis and data science**. I have taken projects from first idea to working product: a game powered by neural networks, an epidemic simulation with 1,000 runs per scenario, and a video game built around five simulation models.
 
-Sumo a eso una base sólida en **diseño de software, pruebas y documentación**. No solo construyo modelos: también compruebo que funcionen y los explico para que otras personas puedan usarlos.
+I also bring hands-on experience in **software design, testing and documentation**. I build models, verify that they work, and explain them so other people can use them.
 
-**Busco mi primera oportunidad en análisis de datos, ciencia de datos o QA.**
+**I am looking for my first opportunity in data analysis, data science or QA.**
 
----
+## Tech Stack
 
-## Tecnologías
+**Languages**
 
-**Lenguajes**
+<p>
+<img src="./assets/badges/python.svg" height="28" alt="Python" />
+<img src="./assets/badges/javascript.svg" height="28" alt="JavaScript" />
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+**Data & Machine Learning**
 
-**Datos y machine learning**
+<p>
+<img src="./assets/badges/tensorflow.svg" height="28" alt="TensorFlow" />
+<img src="./assets/badges/keras.svg" height="28" alt="Keras" />
+<img src="./assets/badges/scikit-learn.svg" height="28" alt="scikit-learn" />
+<img src="./assets/badges/pandas.svg" height="28" alt="Pandas" />
+<img src="./assets/badges/numpy.svg" height="28" alt="NumPy" />
+<img src="./assets/badges/scipy.svg" height="28" alt="SciPy" />
+<img src="./assets/badges/matplotlib.svg" height="28" alt="Matplotlib" />
+<img src="./assets/badges/seaborn.svg" height="28" alt="Seaborn" />
+</p>
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+**Testing & Automation**
 
-**Testing y automatización**
+<p>
+<img src="./assets/badges/selenium.svg" height="28" alt="Selenium" />
+<img src="./assets/badges/cypress.svg" height="28" alt="Cypress" />
+<img src="./assets/badges/playwright.svg" height="28" alt="Playwright" />
+<img src="./assets/badges/appium.svg" height="28" alt="Appium" />
+</p>
 
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Appium](https://img.shields.io/badge/Appium-EE376D?style=flat-square&logo=appium&logoColor=white)
+**Tools & Environments**
 
-**Interfaces y herramientas**
+<p>
+<img src="./assets/badges/git.svg" height="28" alt="Git" />
+<img src="./assets/badges/github.svg" height="28" alt="GitHub" />
+<img src="./assets/badges/jupyter.svg" height="28" alt="Jupyter" />
+<img src="./assets/badges/google-colab.svg" height="28" alt="Google Colab" />
+<img src="./assets/badges/pygame.svg" height="28" alt="Pygame" />
+<img src="./assets/badges/tkinter.svg" height="28" alt="Tkinter" />
+</p>
 
-![Pygame](https://img.shields.io/badge/Pygame-2B7A3D?style=flat-square)
-![Tkinter](https://img.shields.io/badge/Tkinter-306998?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+**Currently Learning**
 
-**Fortaleciendo ahora**
+<p>
+<img src="./assets/badges/sql.svg" height="28" alt="SQL" />
+<img src="./assets/badges/excel.svg" height="28" alt="Excel" />
+<img src="./assets/badges/ibm-cognos.svg" height="28" alt="IBM Cognos" />
+</p>
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
-![IBM Cognos](https://img.shields.io/badge/IBM_Cognos-1261FE?style=flat-square)
+## Featured Projects
 
----
+### [GRUdle](https://github.com/StefannyArias17/GRUdle-Deep-Learning-Game) · Human vs. Artificial Intelligence
+<p>
+<img src="./assets/badges/python.svg" height="28" alt="Python" />
+<img src="./assets/badges/tensorflow.svg" height="28" alt="TensorFlow" />
+<img src="./assets/badges/keras.svg" height="28" alt="Keras" />
+<img src="./assets/badges/numpy.svg" height="28" alt="NumPy" />
+<img src="./assets/badges/tkinter.svg" height="28" alt="Tkinter" />
+<img src="./assets/badges/google-colab.svg" height="28" alt="Google Colab" />
+</p>
 
-## Proyectos destacados
+A game where a person competes in real time against a neural network to guess a hidden word. **I designed and developed it from scratch for an internal university talk.**
 
-### [`GRUdle`](https://github.com/StefannyArias17/GRUdle-Deep-Learning-Game) · Humano vs. inteligencia artificial
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Tkinter](https://img.shields.io/badge/Tkinter-306998?style=flat-square)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
+- Two deep learning models: a GRU network that predicts from the letter sequence, and an MLP that uses the clues gathered so far.
+- Custom Spanish dataset with around 480 words in six categories.
+- End-to-end development: data, training, game logic, AI agent and graphical interface.
 
-Juego en el que una persona compite en tiempo real contra una red neuronal para adivinar una palabra oculta. **Lo diseñé y desarrollé desde cero para una ponencia interna de la universidad.**
+### NutraMed · Functional Medicine Platform
+<p>
+<img src="./assets/badges/nestjs.svg" height="28" alt="NestJS" />
+<img src="./assets/badges/postgresql.svg" height="28" alt="PostgreSQL" />
+<img src="./assets/badges/prisma.svg" height="28" alt="Prisma" />
+<img src="./assets/badges/docker.svg" height="28" alt="Docker" />
+<img src="./assets/badges/aws-sns-sqs.svg" height="28" alt="AWS SNS/SQS" />
+<img src="./assets/badges/keycloak.svg" height="28" alt="Keycloak" />
+</p>
 
-- Dos modelos de deep learning: una red GRU que predice a partir de la secuencia de letras y una red MLP que aprovecha las pistas acumuladas.
-- Dataset propio en español con cerca de 480 palabras en seis categorías.
-- Desarrollo completo: datos, entrenamiento, lógica del juego, agente de IA e interfaz gráfica.
+A platform to find functional medicine professionals and book appointments, with a backend of five event-driven microservices. Team project, private repository.
 
----
+**My role: software designer, tester and owner of all project documentation** across every stage of the software engineering process.
 
-### `NutraMed` · Plataforma de medicina funcional
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS SNS/SQS](https://img.shields.io/badge/AWS_SNS%2FSQS-FF9900?style=flat-square)
-![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
+### [EpiSim](https://github.com/StefannyArias17/SC-Metodo-Montecarlo-Propagacion-de-enfermedades) · Monte Carlo Epidemic Simulation
+<p>
+<img src="./assets/badges/python.svg" height="28" alt="Python" />
+<img src="./assets/badges/numpy.svg" height="28" alt="NumPy" />
+<img src="./assets/badges/matplotlib.svg" height="28" alt="Matplotlib" />
+</p>
 
-Plataforma para buscar profesionales y agendar citas, con un backend de cinco microservicios que se comunican por eventos. Proyecto en equipo, con repositorio privado.
+A stochastic simulation of the SEIR model that studies how a disease spreads and measures the effect of vaccination. Team project in which **I developed most of the implementation**.
 
-**Mi rol: diseñadora de software, tester y responsable de toda la documentación** en todas las etapas de la ingeniería de software.
+- 1,000 independent simulations per scenario, with a population of 10,000 people.
+- Vaccination reduced peak infections by **46.7%** within the model.
+- Includes sensitivity and convergence analysis, confidence intervals, and six statistical tests of the random number generator.
 
----
+### [SimuBomber: Caos](https://github.com/maria-sogamoso/simubomber-caos-simulation) · Simulation-Driven Video Game
+<p>
+<img src="./assets/badges/python.svg" height="28" alt="Python" />
+<img src="./assets/badges/pygame.svg" height="28" alt="Pygame" />
+<img src="./assets/badges/numpy.svg" height="28" alt="NumPy" />
+<img src="./assets/badges/matplotlib.svg" height="28" alt="Matplotlib" />
+</p>
 
-### [`EpiSim`](https://github.com/StefannyArias17/SC-Metodo-Montecarlo-Propagacion-de-enfermedades) · Simulación de epidemias con Monte Carlo
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+A Bomberman-style game with three levels, designed from scratch as a team. **I contributed to the game design, the search for characters and visual assets, and the implementation of the simulation models.**
 
-Simulación estocástica del modelo SEIR para estudiar cómo se propaga una enfermedad y medir el efecto de la vacunación. Proyecto en equipo, en el que **desarrollé la mayor parte de la implementación**.
+- Five models working inside the game: random walks, M/M/1 queues, Monte Carlo, agents and system dynamics.
+- Enemies that perceive, chase and flee, with behavior that adapts to the level of chaos.
 
-- 1.000 simulaciones independientes por escenario, con una población de 10.000 personas.
-- La vacunación redujo el pico de infectados en un **46,7 %** dentro del modelo.
-- Incluye análisis de sensibilidad, convergencia, intervalos de confianza y seis pruebas estadísticas del generador de números.
+### [DBSCAN + t-SNE + UMAP](https://github.com/lunna21/Sustentacion-dbscan-umap-t-SNE-MERCHAN_OCHOA_PULIDO_SOSA) · Clustering and Dimensionality Reduction
+<p>
+<img src="./assets/badges/python.svg" height="28" alt="Python" />
+<img src="./assets/badges/scikit-learn.svg" height="28" alt="scikit-learn" />
+<img src="./assets/badges/umap.svg" height="28" alt="UMAP" />
+<img src="./assets/badges/pandas.svg" height="28" alt="Pandas" />
+<img src="./assets/badges/scipy.svg" height="28" alt="SciPy" />
+<img src="./assets/badges/seaborn.svg" height="28" alt="Seaborn" />
+<img src="./assets/badges/jupyter.svg" height="28" alt="Jupyter" />
+</p>
 
----
+A comparison of t-SNE and UMAP as a step before DBSCAN clustering. Covers data exploration and preparation, hyperparameter tuning, and evaluation with 13 metrics. Team project.
 
-### [`SimuBomber: Caos`](https://github.com/maria-sogamoso/simubomber-caos-simulation) · Videojuego con modelos de simulación
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pygame](https://img.shields.io/badge/Pygame-2B7A3D?style=flat-square)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+### [Star Runner Lite](https://github.com/FernandoCifuentesB/game-star-runner) · Web Video Game
+<p>
+<img src="./assets/badges/javascript.svg" height="28" alt="JavaScript" />
+<img src="./assets/badges/kaboom-js.svg" height="28" alt="Kaboom.js" />
+<img src="./assets/badges/node-js.svg" height="28" alt="Node.js" />
+<img src="./assets/badges/express.svg" height="28" alt="Express" />
+</p>
 
-Videojuego tipo Bomberman con tres niveles, diseñado desde cero en equipo. **Participé en el diseño del juego, la búsqueda de personajes y recursos visuales, y la implementación de los modelos de simulación.**
+A 2D platform game with a REST API that stores scores, applying design patterns and SOLID principles. Team project in which **I developed the menu, character selection and high score screens**.
 
-- Cinco modelos integrados en la partida: caminatas aleatorias, colas M/M/1, Monte Carlo, agentes y dinámica de sistemas.
-- Enemigos que perciben, persiguen y huyen, y una dificultad que responde al nivel de caos.
+## Education & Certifications
 
----
-
-### [`DBSCAN + t-SNE + UMAP`](https://github.com/lunna21/Sustentacion-dbscan-umap-t-SNE-MERCHAN_OCHOA_PULIDO_SOSA) · Clustering y reducción dimensional
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![UMAP](https://img.shields.io/badge/UMAP-5B4B9A?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=black)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-Comparación de t-SNE y UMAP como paso previo al clustering con DBSCAN. Cubre exploración y preparación de datos, ajuste de hiperparámetros y evaluación con 13 métricas. Proyecto en equipo.
-
----
-
-### [`Star Runner Lite`](https://github.com/FernandoCifuentesB/game-star-runner) · Videojuego web
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Kaboom.js](https://img.shields.io/badge/Kaboom.js-8E44AD?style=flat-square)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-
-Juego de plataformas en 2D con API REST para guardar puntajes, que aplica patrones de diseño y principios SOLID. Proyecto en equipo, en el que **desarrollé el menú, la selección de personaje y la tabla de mejores puntajes**.
-
----
-
-## Formación
-
-| Programa | Institución | Estado |
+| Program | Institution | Status |
 |---|---|---|
-| Ingeniería de Sistemas y Computación | UPTC | Próxima a graduarme |
-| IBM Data Analyst Professional Certificate | IBM · Coursera | En curso |
-| IBM Data Science Professional Certificate | IBM · Coursera | Siguiente paso |
+| Systems and Computing Engineering | Universidad Pedagógica y Tecnológica de Colombia (UPTC) | About to graduate |
+| IBM Data Analyst Professional Certificate | IBM · Coursera | In progress |
+| IBM Data Science Professional Certificate | IBM · Coursera | Planned |
 
 <p align="center">
   <img src="./assets/footer.svg" width="100%" alt="" />
